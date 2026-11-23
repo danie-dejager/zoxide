@@ -1,6 +1,6 @@
 %define name zoxide
 %define version 0.10.0
-%define release 2%{?dist}
+%define release 3%{?dist}
 
 Summary:  Fast cd command that learns your habits
 Name:     %{name}
@@ -60,6 +60,7 @@ install -m 644 man/man1/*.1.gz %{buildroot}%{_mandir}/man1/
 %{_mandir}/man1/*.1.gz
 
 %changelog
+* Mon Nov 23 2026 - Danie de Jager - 0.10.0-3
 * Tue Sep 02 2026 - Danie de Jager - 0.10.0-2
 * Thu Jul 09 2026 - Danie de Jager - 0.10.0-1
 * Wed Jun 10 2026 - Danie de Jager - 0.9.9-2
